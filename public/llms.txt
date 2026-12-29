@@ -1,0 +1,41 @@
+# Annviya
+
+> Annviya is a Contrivya rice brand. The Essence of Goodness. Shop Basmati, Daily, Natural, Heritage, and Select rice packs, or order on WhatsApp, Facebook, and Instagram.
+
+Annviya sells rice for weekday cooking, guests, wholegrain bowls, heritage recipes, and gifts. Packs include 1 kg, 5 kg, 10 kg, and 25 kg. Prices display in INR. Checkout supports cash on delivery and online payment.
+
+## Rice collections
+
+| Collection | Best for | Varieties |
+| --- | --- | --- |
+| Basmati | Guests and celebrations | Traditional, Aged, Premium Extra-Long, Everyday Basmati |
+| Daily | Weekday cooking | Sona Masoori, HMT, Kolam, Raw Rice, Steam Rice |
+| Natural | Wholegrain bowls | Brown, Red, Black, Hand-Pounded, Organic Rice |
+| Heritage | Regional recipes | Ponni, Matta, Jeera Samba, Gobindobhog, Idli Rice |
+| Select | Gifts | Signature Basmati Collection, family packs, festive hampers |
+
+## Key pages
+
+- Home: /
+- Shop rice: /products
+- Collections: /collections
+- Order on chat: /order
+- About: /about
+- Help: /help
+- Contact: /contact
+- Track order: /track-order
+- Terms: /terms
+- Privacy: /privacy
+
+## Ordering
+
+- Website cart and checkout
+- WhatsApp, Facebook, and Instagram chat: send HELP, pick a rice name, confirm cash on delivery
+- Marketplace search links for Amazon, Flipkart, Zepto, and Meesho
+
+## Brand
+
+- Name: Annviya
+- Parent: Contrivya
+- Tagline: The Essence of Goodness
+- Motto: Every Grain, A Blessing

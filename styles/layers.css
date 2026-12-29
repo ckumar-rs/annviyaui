@@ -1,0 +1,2 @@
+/* Must load before globals.css — sets cascade layer order for Astryx + Tailwind v3 */
+@layer reset, tw-preflight, astryx-base, astryx-theme;

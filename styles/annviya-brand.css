@@ -1,0 +1,1429 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap");
+
+.annviya-brand {
+  --av-green: #1a4334;
+  --av-forest: #0f241c;
+  --av-gold: #c4a35a;
+  --av-gold-bright: #e0c27a;
+  --av-deepgold: #7a5e28;
+  --av-ivory: #ffffff;
+  --av-ink: #16241e;
+  --av-muted: #4d5e56;
+  --av-earth: #6a4330;
+  --av-terra: #9a4530;
+  --av-burgundy: #6a1e2c;
+  --av-line: rgb(26 67 52 / 0.14);
+  --av-gold-line: rgb(196 163 90 / 0.42);
+  --av-display: "Cinzel", "Palatino Linotype", Palatino, serif;
+  --av-voice: "Cormorant Garamond", Georgia, serif;
+  --av-sans: "Jost", "Segoe UI", sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: var(--av-forest);
+  color: var(--av-ivory);
+  font-family: var(--av-sans);
+  line-height: 1.55;
+  scroll-behavior: smooth;
+}
+
+.annviya-brand *,
+.annviya-brand *::before,
+.annviya-brand *::after {
+  box-sizing: border-box;
+}
+
+.annviya-brand a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.annviya-brand button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.annviya-brand img,
+.annviya-brand svg,
+.annviya-brand video {
+  display: block;
+  vertical-align: middle;
+}
+
+.annviya-brand :focus-visible {
+  outline: 2px solid var(--av-gold);
+  outline-offset: 3px;
+}
+
+.annviya-brand ::selection {
+  background: var(--av-green);
+  color: var(--av-ivory);
+}
+
+.annviya-brand .av-header {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  z-index: 30;
+  border-bottom: 1px solid var(--av-gold-line);
+  background: rgb(15 36 28 / 0.94);
+  backdrop-filter: blur(8px);
+}
+
+.annviya-brand .av-header-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding: 0.75rem 1rem;
+}
+
+.annviya-brand .av-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.annviya-brand .av-logo-mark {
+  width: 1.75rem;
+  height: 1.5rem;
+  color: var(--av-gold-bright);
+  flex-shrink: 0;
+}
+
+.annviya-brand .av-logo-name {
+  font-family: var(--av-display);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-nav {
+  display: none;
+  margin-left: auto;
+  gap: 0.25rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.annviya-brand .av-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.annviya-brand .av-nav a,
+.annviya-brand .av-shop-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  touch-action: manipulation;
+}
+
+.annviya-brand .av-nav a {
+  position: relative;
+}
+
+.annviya-brand .av-nav a::after {
+  content: "";
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.45rem;
+  left: 0.5rem;
+  height: 1px;
+  background: var(--av-gold-bright);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.28s ease;
+}
+
+.annviya-brand .av-nav a.is-active,
+.annviya-brand .av-mobile-nav a.is-active {
+  color: var(--av-gold-bright);
+}
+
+.annviya-brand .av-nav a.is-active::after {
+  transform: scaleX(1);
+}
+
+.annviya-brand .av-shop-link {
+  color: var(--av-gold-bright);
+}
+
+.annviya-brand .av-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.annviya-brand .av-header-actions-always {
+  display: flex;
+  margin-left: auto;
+}
+
+.annviya-brand .av-menu-btn {
+  margin-left: 0;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-mobile-nav {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--av-gold-line);
+  padding: 0.5rem 1rem;
+}
+
+.annviya-brand .av-mobile-nav a {
+  min-height: 2.75rem;
+  padding: 0.75rem 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.annviya-brand section[id] {
+  scroll-margin-top: 4.5rem;
+  overflow-anchor: none;
+}
+
+.annviya-brand .av-hero,
+.annviya-brand .av-blessing {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.annviya-brand .av-hero-slideshow {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.annviya-brand .av-hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  pointer-events: none;
+}
+
+.annviya-brand .av-hero-slide.is-active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.annviya-brand .av-hero-controls {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 1.15rem;
+}
+
+.annviya-brand .av-hero-nav {
+  position: absolute;
+  top: 5.25rem;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0 0.55rem;
+  border: 1px solid var(--av-gold-line);
+  background: rgb(15 36 28 / 0.72);
+  color: var(--av-gold-bright);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  touch-action: manipulation;
+}
+
+.annviya-brand .av-hero-nav.is-prev {
+  left: 0.35rem;
+}
+
+.annviya-brand .av-hero-nav.is-next {
+  right: 0.35rem;
+}
+
+.annviya-brand .av-hero-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+}
+
+.annviya-brand .av-hero-dots button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  touch-action: manipulation;
+}
+
+.annviya-brand .av-hero-dots button::before {
+  content: "";
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 1px solid var(--av-gold-bright);
+  background: rgb(15 36 28 / 0.55);
+}
+
+.annviya-brand .av-hero-dots button.is-active::before {
+  width: 1.45rem;
+  background: var(--av-gold-bright);
+  border-color: var(--av-gold-bright);
+}
+
+.annviya-brand .av-hero-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.annviya-brand .av-film-slot,
+.annviya-brand .av-film,
+.annviya-brand .av-still {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.annviya-brand .av-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(to top, var(--av-forest) 0%, rgb(15 36 28 / 0.28) 42%, rgb(15 36 28 / 0.58) 100%);
+}
+
+.annviya-brand .av-hero-copy,
+.annviya-brand .av-blessing-copy {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding: 7rem 1.25rem 4.5rem;
+}
+
+.annviya-brand .av-hero .av-hero-copy {
+  pointer-events: none;
+}
+
+.annviya-brand .av-hero .av-hero-copy a,
+.annviya-brand .av-hero .av-hero-copy button {
+  pointer-events: auto;
+}
+
+.annviya-brand .av-hero-lotus {
+  width: 3.5rem;
+  height: 3rem;
+  color: var(--av-gold-bright);
+}
+
+.annviya-brand h1.av-hero-title {
+  margin-top: 1.25rem;
+  font-family: var(--av-display);
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  color: var(--av-gold-bright);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.annviya-brand .av-hero-brand,
+.annviya-brand .av-hero-query {
+  display: block;
+}
+
+.annviya-brand .av-hero-query {
+  margin-top: 0.45rem;
+  font-size: 0.42em;
+  letter-spacing: 0.34em;
+}
+
+.annviya-brand .av-kicker {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-voice-lg {
+  margin-top: 0.75rem;
+  font-family: var(--av-voice);
+  font-size: 1.875rem;
+  font-style: italic;
+}
+
+.annviya-brand .av-lead {
+  margin-top: 1.25rem;
+  max-width: 28rem;
+  font-size: 0.875rem;
+  color: rgb(255 255 255 / 0.82);
+}
+
+.annviya-brand .av-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 2rem;
+  padding: 0 1.25rem;
+  background: var(--av-gold);
+  color: var(--av-forest);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  touch-action: manipulation;
+}
+
+.annviya-brand .av-cta:hover {
+  background: var(--av-gold-bright);
+}
+
+.annviya-brand .av-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.annviya-brand .av-cta-row .av-cta {
+  margin-top: 0;
+}
+
+.annviya-brand .av-cta-ghost {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border: 1px solid var(--av-gold-line);
+  color: var(--av-ivory);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  touch-action: manipulation;
+}
+
+.annviya-brand .av-cta-ghost:hover {
+  border-color: var(--av-gold-bright);
+  color: var(--av-gold-bright);
+}
+
+.annviya-brand .av-house,
+.annviya-brand .av-shelf {
+  color: var(--av-ink);
+  padding: 5rem 1.25rem;
+}
+
+.annviya-brand .av-house,
+.annviya-brand .av-shelf {
+  background: #fff;
+  border-top: 1px solid var(--av-gold-line);
+}
+
+.annviya-brand .av-shelf {
+  border-top: 1px solid var(--av-line);
+}
+
+.annviya-brand .av-house-grid,
+.annviya-brand .av-shelf-inner {
+  max-width: 72rem;
+  margin-inline: auto;
+}
+
+.annviya-brand .av-house-grid {
+  display: grid;
+  gap: 3rem;
+}
+
+.annviya-brand .av-deepgold {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--av-deepgold);
+}
+
+.annviya-brand .av-house h2,
+.annviya-brand .av-shelf h2 {
+  margin-top: 0.75rem;
+  font-family: var(--av-display);
+  font-size: 2.25rem;
+  color: var(--av-green);
+  line-height: 1.15;
+}
+
+.annviya-brand .av-house p.av-body,
+.annviya-brand .av-chapter p.av-body,
+.annviya-brand .av-shelf p.av-body {
+  margin-top: 1rem;
+  max-width: 28rem;
+  font-size: 0.875rem;
+  color: var(--av-muted);
+}
+
+.annviya-brand .av-house-quote {
+  margin-top: 1.5rem;
+  max-width: 28rem;
+  font-family: var(--av-voice);
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--av-green);
+}
+
+.annviya-brand .av-tables {
+  margin-top: 1rem;
+}
+
+.annviya-brand .av-tables li {
+  border-top: 1px solid var(--av-line);
+  padding: 0.75rem 0;
+}
+
+.annviya-brand .av-tables a {
+  font-family: var(--av-display);
+  font-size: 1.125rem;
+  color: var(--av-green);
+}
+
+.annviya-brand .av-tables span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: var(--av-muted);
+}
+
+.annviya-brand .av-blessing-copy .av-kicker {
+  margin-top: 0;
+}
+
+.annviya-brand .av-blessing-copy h2 {
+  margin-top: 0.75rem;
+  max-width: 36rem;
+  font-family: var(--av-voice);
+  font-size: 2.25rem;
+  font-style: italic;
+  line-height: 1.15;
+}
+
+.annviya-brand .av-chapter {
+  display: grid;
+  background: var(--av-ivory);
+  color: var(--av-ink);
+}
+
+.annviya-brand .av-chapter-media {
+  position: relative;
+  min-height: 24rem;
+  overflow: hidden;
+}
+
+.annviya-brand .av-chapter-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3.5rem 1.5rem;
+}
+
+.annviya-brand .av-chapter h2 {
+  margin-top: 0.5rem;
+  font-family: var(--av-display);
+  font-size: 3rem;
+  color: var(--av-green);
+  line-height: 1;
+}
+
+.annviya-brand .av-chapter .av-line {
+  margin-top: 0.5rem;
+  font-family: var(--av-voice);
+  font-size: 1.875rem;
+  font-style: italic;
+  color: var(--av-green);
+}
+
+.annviya-brand .av-pack-wrap {
+  margin-top: 2rem;
+  width: 9rem;
+}
+
+.annviya-brand .av-shop-collection {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 1.25rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--av-green);
+  text-decoration: underline;
+  text-decoration-color: var(--av-gold);
+  text-underline-offset: 4px;
+}
+
+.annviya-brand .av-shelf-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1rem;
+  margin-top: 2.5rem;
+}
+
+.annviya-brand .av-shelf-grid a {
+  min-width: 0;
+}
+
+.annviya-brand .av-shelf-grid h3 {
+  margin-top: 0.75rem;
+  font-family: var(--av-display);
+  font-size: 1.125rem;
+  color: var(--av-green);
+}
+
+.annviya-brand .av-shelf-grid p {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: var(--av-muted);
+}
+
+.annviya-brand .av-pack {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  aspect-ratio: 2 / 3.4;
+  border: 2px solid var(--av-gold);
+  padding: 0.375rem;
+}
+
+.annviya-brand .av-pack-inner {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid var(--av-gold);
+  padding: 1rem 0.75rem 0.75rem;
+}
+
+.annviya-brand .av-pack-lotus {
+  width: 2.5rem;
+  height: 2rem;
+}
+
+.annviya-brand .av-pack-name {
+  margin-top: 0.5rem;
+  font-family: var(--av-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-pack-essence {
+  font-family: var(--av-voice);
+  font-size: 0.875rem;
+  font-style: italic;
+  line-height: 1.25;
+}
+
+.annviya-brand .av-pack-rule {
+  display: block;
+  width: 2.5rem;
+  height: 1px;
+  margin-top: 0.75rem;
+  background: currentColor;
+}
+
+.annviya-brand .av-pack-band {
+  width: 100%;
+  margin-top: 0.75rem;
+  padding: 0.25rem 0;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-pack-collection {
+  margin-top: 0.75rem;
+  font-family: var(--av-display);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-pack-variety {
+  margin-top: 0.25rem;
+  padding: 0 0.25rem;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+
+.annviya-brand .av-pack-foot {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+.annviya-brand .av-pack-grain {
+  width: 100%;
+  height: 2rem;
+}
+
+.annviya-brand .av-pack-weight {
+  margin-top: 0.25rem;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-pack-ivory { background: var(--av-ivory); color: var(--av-green); }
+.annviya-brand .av-pack-green { background: var(--av-green); color: var(--av-gold-bright); }
+.annviya-brand .av-pack-green .av-pack-essence,
+.annviya-brand .av-pack-green .av-pack-variety,
+.annviya-brand .av-pack-green .av-pack-weight { color: var(--av-ivory); }
+.annviya-brand .av-pack-earth { background: var(--av-earth); color: var(--av-ivory); }
+.annviya-brand .av-pack-terra { background: var(--av-terra); color: var(--av-ivory); }
+.annviya-brand .av-pack-burgundy { background: var(--av-burgundy); color: var(--av-gold-bright); }
+.annviya-brand .av-pack-burgundy .av-pack-essence,
+.annviya-brand .av-pack-burgundy .av-pack-variety,
+.annviya-brand .av-pack-burgundy .av-pack-weight { color: var(--av-ivory); }
+.annviya-brand .av-band-green { background: var(--av-green); color: var(--av-ivory); }
+.annviya-brand .av-band-gold { background: var(--av-gold); color: var(--av-forest); }
+.annviya-brand .av-rule-gold { background: var(--av-gold); }
+
+.annviya-brand .av-footer {
+  background: var(--av-forest);
+  padding: 4rem 1rem;
+  text-align: center;
+  border-top: 1px solid var(--av-gold-line);
+}
+
+.annviya-brand .av-footer-lotus {
+  width: 2.5rem;
+  height: 2rem;
+  margin-inline: auto;
+  color: var(--av-gold-bright);
+}
+
+.annviya-brand .av-footer-name {
+  margin-top: 0.75rem;
+  font-family: var(--av-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--av-gold-bright);
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-footer-line {
+  font-family: var(--av-voice);
+  font-size: 1.5rem;
+  font-style: italic;
+  color: rgb(255 255 255 / 0.88);
+}
+
+.annviya-brand .av-brochure {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  text-decoration: underline;
+}
+
+.annviya-brand .av-footer-brand {
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-footer-shop {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 1rem;
+  color: var(--av-gold-bright);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-order {
+  background: var(--av-ivory);
+  color: var(--av-ink);
+  padding: 4.5rem 1rem;
+}
+
+.annviya-brand .av-order-inner,
+.annviya-brand .av-order-chat {
+  width: min(42rem, 100%);
+  margin-inline: auto;
+}
+
+.annviya-brand .av-order h2,
+.annviya-brand .av-order-chat h1 {
+  margin-top: 0.5rem;
+  font-family: var(--av-display);
+  font-size: 2rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--av-green);
+}
+
+.annviya-brand .av-order-grid,
+.annviya-brand .av-marketplace-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.annviya-brand .av-marketplaces {
+  background: #fff;
+}
+
+.annviya-brand .av-marketplaces .av-order-inner {
+  width: min(56rem, 100%);
+}
+
+.annviya-brand .av-order-card {
+  display: flex;
+  min-height: 5.5rem;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.2rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--av-line);
+  background: #fff;
+  touch-action: manipulation;
+}
+
+.annviya-brand .av-order-card:hover {
+  border-color: var(--av-gold-line);
+}
+
+.annviya-brand .av-marketplace-card {
+  align-items: flex-start;
+  min-height: 8.25rem;
+  justify-content: flex-start;
+  gap: 0.28rem;
+}
+
+.annviya-brand .av-marketplace-logo.marketplace-logo-slot {
+  height: 2.15rem;
+  min-width: 2.15rem;
+  margin-bottom: 0.35rem;
+  justify-content: flex-start;
+}
+
+.annviya-brand .av-marketplace-logo .marketplace-logo {
+  height: 2rem;
+  max-width: 8.5rem;
+}
+
+.annviya-brand .av-marketplace-logo .marketplace-logo.is-icon {
+  width: 2.15rem;
+  height: 2.15rem;
+}
+
+.annviya-brand .av-order-card strong {
+  font-family: var(--av-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--av-green);
+}
+
+.annviya-brand .av-order-kicker,
+.annviya-brand .av-order-card span:last-child {
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--av-deepgold);
+}
+
+.annviya-brand .av-footer-order {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.annviya-brand .av-footer-order a {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  color: var(--av-gold-bright);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.annviya-brand .av-footer-marketplaces a {
+  gap: 0.45rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: var(--av-ivory);
+  color: var(--av-green);
+  letter-spacing: 0.12em;
+}
+
+.annviya-brand .av-footer-marketplaces .av-marketplace-logo.marketplace-logo-slot {
+  height: 1.25rem;
+  min-width: 1.25rem;
+  margin: 0;
+}
+
+.annviya-brand .av-footer-marketplaces .av-marketplace-logo .marketplace-logo {
+  height: 1.15rem;
+  max-width: 4.75rem;
+}
+
+.annviya-brand .av-footer-marketplaces .av-marketplace-logo .marketplace-logo.is-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.annviya-brand.av-order-page {
+  background: var(--av-ivory);
+  color: var(--av-ink);
+}
+
+.annviya-brand.av-order-page .av-header {
+  color: var(--av-ivory);
+}
+
+.annviya-brand .av-order-chat {
+  padding: 6.5rem 1rem 3rem;
+}
+
+.annviya-brand .av-order-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.annviya-brand .av-order-tabs a,
+.annviya-brand .av-order-app,
+.annviya-brand .av-order-start button,
+.annviya-brand .av-order-start-btn,
+.annviya-brand .av-chat-compose button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 1px solid var(--av-line);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  touch-action: manipulation;
+}
+
+.annviya-brand .av-order-tabs a.is-active,
+.annviya-brand .av-order-start button,
+.annviya-brand .av-order-start-btn,
+.annviya-brand .av-chat-compose button {
+  background: var(--av-green);
+  color: var(--av-ivory);
+  border-color: var(--av-green);
+}
+
+.annviya-brand .av-order-tabs .marketplace-logo-slot,
+.annviya-brand .av-order-app .marketplace-logo-slot {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.annviya-brand .av-order-tabs .marketplace-logo,
+.annviya-brand .av-order-app .marketplace-logo {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.annviya-brand .av-order-tabs a.is-active .marketplace-logo-slot {
+  padding: 0.08rem;
+  border-radius: 999px;
+  background: #fff;
+}
+
+.annviya-brand .av-order-app {
+  margin-bottom: 1rem;
+  color: var(--av-green);
+}
+
+.annviya-brand .av-order-start {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.annviya-brand .av-order-start label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+}
+
+.annviya-brand .av-order-start input,
+.annviya-brand .av-chat-compose input {
+  min-height: 2.75rem;
+  width: 100%;
+  padding: 0 0.85rem;
+  border: 1px solid var(--av-line);
+  background: #fff;
+  color: var(--av-ink);
+  font: inherit;
+}
+
+.annviya-brand .av-chat {
+  margin-top: 1.25rem;
+  border: 1px solid var(--av-line);
+  background: #fff;
+}
+
+.annviya-brand .av-chat-log {
+  display: flex;
+  max-height: 22rem;
+  flex-direction: column;
+  gap: 0.65rem;
+  overflow: auto;
+  padding: 1rem;
+}
+
+.annviya-brand .av-chat-log p {
+  max-width: 92%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 0.7rem 0.85rem;
+}
+
+.annviya-brand .av-chat-log .is-store {
+  align-self: flex-start;
+  background: rgb(26 67 52 / 0.08);
+}
+
+.annviya-brand .av-chat-log .is-you {
+  align-self: flex-end;
+  background: var(--av-green);
+  color: var(--av-ivory);
+}
+
+.annviya-brand .av-chat-compose {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border-top: 1px solid var(--av-line);
+}
+
+.annviya-brand .av-order-error {
+  margin-top: 0.75rem;
+  color: var(--av-terra);
+}
+
+.annviya-brand .av-range-wrap {
+  margin-top: 1.5rem;
+  overflow-x: auto;
+}
+
+.annviya-brand .av-range {
+  width: 100%;
+  min-width: 36rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+@media (max-width: 39.99rem) {
+  .annviya-brand .av-range {
+    min-width: 0;
+  }
+
+  .annviya-brand .av-range thead {
+    display: none;
+  }
+
+  .annviya-brand .av-range,
+  .annviya-brand .av-range caption,
+  .annviya-brand .av-range tbody,
+  .annviya-brand .av-range tr,
+  .annviya-brand .av-range th,
+  .annviya-brand .av-range td {
+    display: block;
+    width: 100%;
+  }
+
+  .annviya-brand .av-range tr {
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--av-line);
+  }
+
+  .annviya-brand .av-range th,
+  .annviya-brand .av-range td {
+    padding: 0.15rem 0;
+    border-bottom: 0;
+  }
+}
+
+.annviya-brand .av-range caption {
+  margin-bottom: 0.75rem;
+  text-align: left;
+  color: var(--av-muted);
+}
+
+.annviya-brand .av-range th,
+.annviya-brand .av-range td {
+  padding: 0.7rem 0.75rem;
+  border-bottom: 1px solid var(--av-line);
+  vertical-align: top;
+}
+
+.annviya-brand .av-range a {
+  color: var(--av-deepgold);
+  text-decoration: underline;
+}
+
+.annviya-brand .av-faq {
+  padding: 4.5rem 1.25rem;
+  background: var(--av-ivory);
+}
+
+.annviya-brand .av-faq-inner {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.annviya-brand .av-faq-list {
+  margin-top: 1.5rem;
+}
+
+.annviya-brand .av-faq-list div + div {
+  margin-top: 1.25rem;
+}
+
+.annviya-brand .av-faq-list dt {
+  font-weight: 600;
+  color: var(--av-ink);
+}
+
+.annviya-brand .av-faq-list dd {
+  margin: 0.4rem 0 0;
+  color: var(--av-muted);
+}
+
+.annviya-brand .av-faq-list a {
+  color: var(--av-deepgold);
+  text-decoration: underline;
+}
+
+.annviya-brand .av-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.annviya-brand .av-footer-links a {
+  color: var(--av-gold-bright);
+  text-decoration: underline;
+}
+
+@media (min-width: 40rem) {
+  .annviya-brand h1.av-hero-title {
+    font-size: 4.5rem;
+  }
+
+  .annviya-brand .av-voice-lg {
+    font-size: 2.25rem;
+  }
+
+  .annviya-brand .av-shelf-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .annviya-brand .av-order-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .annviya-brand .av-marketplace-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 48rem) {
+  .annviya-brand .av-house-grid,
+  .annviya-brand .av-chapter {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .annviya-brand .av-header-inner {
+    gap: 0.35rem;
+    padding-inline: 0.75rem;
+  }
+
+  .annviya-brand .av-shop-link,
+  .annviya-brand .av-menu-btn {
+    padding-inline: 0.4rem;
+    letter-spacing: 0.12em;
+  }
+}
+
+@media (min-width: 64rem) {
+  .annviya-brand .av-nav {
+    display: flex;
+    min-width: 0;
+  }
+
+  .annviya-brand .av-header-actions {
+    margin-left: 0;
+  }
+
+  .annviya-brand .av-menu-btn,
+  .annviya-brand .av-mobile-nav {
+    display: none;
+  }
+
+  .annviya-brand .av-chapter-media.is-end {
+    order: 2;
+  }
+
+  .annviya-brand .av-chapter-copy {
+    padding-inline: 3rem;
+  }
+
+  .annviya-brand .av-blessing-copy h2 {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .annviya-brand .av-marketplace-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .annviya-brand .av-shelf-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@keyframes av-arrive-up {
+  from {
+    opacity: 0;
+    transform: translateY(1.1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes av-arrive-left {
+  from {
+    opacity: 0;
+    transform: translateX(-1.25rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes av-arrive-right {
+  from {
+    opacity: 0;
+    transform: translateX(1.25rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes av-arrive-media {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes av-arrive-pack {
+  from {
+    opacity: 0;
+    transform: translateY(0.8rem) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes av-arrive-blessing {
+  from {
+    opacity: 0;
+    transform: translateY(1.4rem);
+    letter-spacing: 0.08em;
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: normal;
+  }
+}
+
+.annviya-brand #house.is-arriving .av-house-grid > div:first-child {
+  animation: av-arrive-left 0.7s ease-out both;
+}
+
+.annviya-brand #house.is-arriving .av-house-grid > div:last-child {
+  animation: av-arrive-right 0.7s ease-out 0.08s both;
+}
+
+.annviya-brand #house.is-arriving .av-tables li {
+  animation: av-arrive-up 0.45s ease-out both;
+}
+
+.annviya-brand #house.is-arriving .av-tables li:nth-child(1) { animation-delay: 0.1s; }
+.annviya-brand #house.is-arriving .av-tables li:nth-child(2) { animation-delay: 0.16s; }
+.annviya-brand #house.is-arriving .av-tables li:nth-child(3) { animation-delay: 0.22s; }
+.annviya-brand #house.is-arriving .av-tables li:nth-child(4) { animation-delay: 0.28s; }
+.annviya-brand #house.is-arriving .av-tables li:nth-child(5) { animation-delay: 0.34s; }
+.annviya-brand #house.is-arriving .av-tables li:nth-child(6) { animation-delay: 0.4s; }
+
+.annviya-brand #blessing.is-arriving .av-film,
+.annviya-brand #blessing.is-arriving .av-still {
+  animation: av-arrive-media 0.9s ease-out both;
+}
+
+.annviya-brand #blessing.is-arriving .av-blessing-copy {
+  animation: av-arrive-blessing 0.8s ease-out both;
+}
+
+.annviya-brand .av-chapter.is-arriving .av-chapter-media .av-film,
+.annviya-brand .av-chapter.is-arriving .av-chapter-media .av-still {
+  animation: av-arrive-media 0.85s ease-out both;
+}
+
+.annviya-brand .av-chapter.is-arriving .av-chapter-copy > * {
+  animation: av-arrive-up 0.5s ease-out both;
+}
+
+.annviya-brand .av-chapter.is-arriving .av-chapter-copy > *:nth-child(1) { animation-delay: 0.04s; }
+.annviya-brand .av-chapter.is-arriving .av-chapter-copy > *:nth-child(2) { animation-delay: 0.1s; }
+.annviya-brand .av-chapter.is-arriving .av-chapter-copy > *:nth-child(3) { animation-delay: 0.16s; }
+.annviya-brand .av-chapter.is-arriving .av-chapter-copy > *:nth-child(4) { animation-delay: 0.22s; }
+.annviya-brand .av-chapter.is-arriving .av-chapter-copy > *:nth-child(5) { animation-delay: 0.28s; }
+.annviya-brand .av-chapter.is-arriving .av-chapter-copy > .av-pack-wrap {
+  animation: av-arrive-pack 0.6s ease-out 0.28s both;
+}
+
+.annviya-brand #basmati.is-arriving .av-chapter-copy {
+  animation: av-arrive-left 0.65s ease-out both;
+}
+
+.annviya-brand #daily.is-arriving .av-chapter-copy {
+  animation: av-arrive-right 0.65s ease-out both;
+}
+
+.annviya-brand #natural.is-arriving .av-chapter-media .av-film,
+.annviya-brand #natural.is-arriving .av-chapter-media .av-still {
+  animation: av-arrive-media 1s ease-out both;
+}
+
+.annviya-brand #heritage.is-arriving .av-chapter-copy h2,
+.annviya-brand #heritage.is-arriving .av-chapter-copy .av-line {
+  animation: av-arrive-up 0.7s ease-out both;
+}
+
+.annviya-brand #select.is-arriving .av-pack-wrap {
+  animation: av-arrive-pack 0.7s ease-out 0.18s both;
+}
+
+.annviya-brand #order.is-arriving .av-order-inner,
+.annviya-brand #marketplaces.is-arriving .av-order-inner {
+  animation: av-arrive-up 0.65s ease-out both;
+}
+
+.annviya-brand #order.is-arriving .av-order-card,
+.annviya-brand #marketplaces.is-arriving .av-order-card {
+  animation: av-arrive-up 0.5s ease-out both;
+}
+
+.annviya-brand #order.is-arriving .av-order-card:nth-child(1),
+.annviya-brand #marketplaces.is-arriving .av-order-card:nth-child(1) { animation-delay: 0.08s; }
+.annviya-brand #order.is-arriving .av-order-card:nth-child(2),
+.annviya-brand #marketplaces.is-arriving .av-order-card:nth-child(2) { animation-delay: 0.14s; }
+.annviya-brand #order.is-arriving .av-order-card:nth-child(3),
+.annviya-brand #marketplaces.is-arriving .av-order-card:nth-child(3) { animation-delay: 0.2s; }
+.annviya-brand #marketplaces.is-arriving .av-order-card:nth-child(4) { animation-delay: 0.26s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .annviya-brand {
+    scroll-behavior: auto;
+  }
+
+  .annviya-brand .av-nav a::after {
+    transition: none;
+  }
+
+  .annviya-brand .is-arriving,
+  .annviya-brand .is-arriving * {
+    animation: none !important;
+  }
+
+  .annviya-brand .av-hero-slide {
+    transition: none;
+  }
+}
